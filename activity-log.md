@@ -405,3 +405,10 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 #### Elsewhere on GitHub
 - 💬 @Souvikns commented on asyncapi/cli#2013: Fixed in #2142: registry validation now shows underlying error. Closing thanks for reporting
 
+### 2026-11-29
+- no new activity in this repo; last change was `5f15a78 Change cron schedule to log daily activity at 10 PM IST`
+
+#### Elsewhere on GitHub
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3654: Assigned to @halomanlodestar. Thanks for picking this up! A few things worth knowing: - Open your pull request with `Fixes #3654` in the des…
+- 💬 @halomanlodestar commented on openeverest/openeverest#3654: /assign Hi! I’d like to work on this. I’ve been tracing the import flow and existing backup/restore CLI patterns, and I plan to start with `…
+
