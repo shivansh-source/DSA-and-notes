@@ -152,3 +152,21 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 💬 @keerthikajain commented on openeverest/openeverest#3696: /assign
 - 💬 @keerthikajain commented on openeverest/openeverest#3696: Hi @solovevayaroslavna , @spron-in , I looked into this on the current main branch. I noticed that `checkCoreComponents()` still checks for …
 
+### 2026-12-01
+- 🔨 commit `0b6815b` by @shivansh-source: Update activity-log.md
+
+#### Elsewhere on GitHub
+- Create on shivansh-source/kraftkit
+- 🍴 you forked unikraft/catalog
+- 🍴 you forked unikraft/kraftkit
+- 🍴 you forked unikraft/unikraft
+- 💬 you commented on unikraft/catalog#165: i ran it and tested this also work on 0.21 
+- 💬 you commented on unikraft/catalog#174: works fine on 0.21 
+- 💬 you commented on unikraft/catalog#31: works on 0.21 tested . 
+- 💬 you commented on unikraft/kraftkit#2998: @craciunoiuc  PTAL thank you !
+- 📝 PR opened unikraft/catalog#367: null
+- 📝 PR opened unikraft/kraftkit#2998: null
+- 📝 issue labeled unikraft/kraftkit#2997: `kraft run` ignores `--plat`/`--arch` when a project has more than one built target
+- 📝 issue opened unikraft/kraftkit#2997: `kraft run` ignores `--plat`/`--arch` when a project has more than one built target
+- 🔨 pushed 0 commit(s) to shivansh-source/catalog
+
