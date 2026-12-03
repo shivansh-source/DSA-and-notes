@@ -170,3 +170,12 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 issue opened unikraft/kraftkit#2997: `kraft run` ignores `--plat`/`--arch` when a project has more than one built target
 - 🔨 pushed 0 commit(s) to shivansh-source/catalog
 
+### 2026-12-02
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3696: Unassigned @keerthikajain. This issue is open for anyone to pick up again.
+- 💬 @keerthikajain commented on openeverest/openeverest#3696: /unassign
+- 💬 @keerthikajain commented on openeverest/openeverest#3696: I'm going to unassign myself for now while the expected v2 status behavior is being clarified. The investigation and local regression test a…
+- 🔨 pushed 0 commit(s) to shivansh-source/kraftkit
+
