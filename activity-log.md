@@ -179,3 +179,9 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 💬 @keerthikajain commented on openeverest/openeverest#3696: I'm going to unassign myself for now while the expected v2 status behavior is being clarified. The investigation and local regression test a…
 - 🔨 pushed 0 commit(s) to shivansh-source/kraftkit
 
+### 2026-12-04
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 🍴 you forked openeverest/provider-sdk
+
