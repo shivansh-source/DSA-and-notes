@@ -185,3 +185,10 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 #### Elsewhere on GitHub
 - 🍴 you forked openeverest/provider-sdk
 
+### 2026-12-05
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 📝 PR opened openeverest/provider-sdk#89: null
+- 📝 issue opened openeverest/provider-sdk#88: Generate a Markdown reference of every field an Instance exposes
+
