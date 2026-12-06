@@ -192,3 +192,6 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 PR opened openeverest/provider-sdk#89: null
 - 📝 issue opened openeverest/provider-sdk#88: Generate a Markdown reference of every field an Instance exposes
 
+### 2026-12-06
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
