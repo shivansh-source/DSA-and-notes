@@ -195,3 +195,10 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 ### 2026-12-06
 - no new activity in this repo; last change was `0b6815b Update activity-log.md`
 
+### 2026-12-07
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @Skarlso commented on kubernetes-sigs/kro#845: /close Should be done in https://github.com/kubernetes-sigs/kro/pull/1104.
+- 💬 @kubernetes-prow[bot] commented on kubernetes-sigs/kro#845: @Skarlso: Closing this issue. <details> In response to [this](https://github.com/kubernetes-sigs/kro/issues/845#issuecomment-7463879074): >/…
+
