@@ -208,3 +208,13 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 #### Elsewhere on GitHub
 - 💬 @spron-in commented on openeverest/provider-sdk#89: I found two correctness issues worth addressing before merge: - **Critical: `supportedFields` is ignored for component documentation.** `ins…
 
+### 2026-12-09
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 you commented on openeverest/provider-sdk#89: @spron-in i added what u asked in the comments . PTAL
+- 💬 you commented on unikraft/catalog#367: @razvand Please take a look i did change in the commit message  
+- 📝 PR opened unikraft/kraftkit#3001: null
+- 📝 issue labeled unikraft/kraftkit#3000: kconfig: hex values (0x...) are written quoted to .config and rejected by Kconfig
+- 📝 issue opened unikraft/kraftkit#3000: kconfig: hex values (0x...) are written quoted to .config and rejected by Kconfig
+
