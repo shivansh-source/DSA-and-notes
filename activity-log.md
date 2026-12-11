@@ -218,3 +218,14 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 issue labeled unikraft/kraftkit#3000: kconfig: hex values (0x...) are written quoted to .config and rejected by Kconfig
 - 📝 issue opened unikraft/kraftkit#3000: kconfig: hex values (0x...) are written quoted to .config and rejected by Kconfig
 
+### 2026-12-10
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3654: Unassigned @halomanlodestar. This issue is open for anyone to pick up again.
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3712: <!-- stale-assignment-warning -->@vikash2006-dot are you still working on this? There's been no visible activity for 14 days. No rush — just…
+- 💬 @halomanlodestar commented on openeverest/openeverest#3654: /unassign Not on priority 
+- 💬 you commented on unikraft/catalog#367:  Thanks for the build and run test. Glad it matches: main fails with the pthread_create error and this branch serves pub/sub on QEMU and Fir…
+- 💬 you commented on unikraft/kraftkit#2997: this also came up while testing unikraft/catalog#367 with kraft 0.13.1: with both qemu and fc targets built, kraft run --plat fc --arch x86_…
+- 💬 you commented on unikraft/kraftkit#2998: @craciunoiuc PTAL Thanks for the review. I've addressed all four points and squashed the PR into a single commit (83fb0a0f): - **`-t` with `…
+
