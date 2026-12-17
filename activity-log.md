@@ -279,3 +279,13 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 #### Elsewhere on GitHub
 - 🍴 you forked kividbio/pulumi-kividb
 
+### 2026-12-17
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- ⭐ you starred openeverest/openeverest
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3655: <!-- stale-assignment-warning -->@aditya9515 are you still working on this? There's been no visible activity for 14 days. No rush — just let…
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3696: <!-- stale-assignment-warning -->@aditya9515 are you still working on this? There's been no visible activity for 14 days. No rush — just let…
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3712: Unassigning @vikash2006-dot after 21 days without activity, so this is available again. @vikash2006-dot this isn't a judgement — life happen…
+- 💬 @oksana-grishchenko commented on openeverest/provider-percona-postgresql#120: the duplicates are already since https://github.com/openeverest/provider-percona-postgresql/pull/128 the weird order of versions in the list…
+
