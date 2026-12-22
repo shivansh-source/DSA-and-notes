@@ -310,3 +310,11 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 💬 @kubernetes-prow[bot] commented on kubernetes-sigs/kro#188: @Skarlso: Closing this issue. <details> In response to [this](https://github.com/kubernetes-sigs/kro/issues/188#issuecomment-7919015734): >/…
 - 💬 @razvand commented on unikraft/catalog#367: @shivansh-source , see the comments above about the workflow.
 
+### 2026-12-22
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 you commented on unikraft/catalog#367: @razvand Fixed the workflow exclusion (Readme.md) in a separate commit, and capitalised the author name.
+- 💬 you commented on unikraft/kraftkit#2998: @craciunoiuc  Fixed in c06056c2: Pre now resolves platform aliases once, so both Filter calls get the canonical name, and the second error m…
+- 📝 PR merged unikraft/kraftkit#2998: null
+
