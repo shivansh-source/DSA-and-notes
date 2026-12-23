@@ -318,3 +318,25 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 💬 you commented on unikraft/kraftkit#2998: @craciunoiuc  Fixed in c06056c2: Pre now resolves platform aliases once, so both Filter calls get the canonical name, and the second error m…
 - 📝 PR merged unikraft/kraftkit#2998: null
 
+### 2026-12-23
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @SaharshBhatnagar commented on openeverest/openeverest#3107: /assign
+- 💬 @craciunoiuc commented on unikraft/kraftkit#3001: You have a conflict :D
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3107: Assigned to @SaharshBhatnagar. Thanks for picking this up! A few things worth knowing: - Open your pull request with `Fixes #3107` in the de…
+- 💬 @kasperlewau commented on open-cluster-management-io/ocm#1246: Seeing this on v1.3.1 with `registrationConfiguration.registrationDriver.authType: grpc` against a gRPC hub. The cluster registers and works…
+- 💬 you commented on unikraft/kraftkit#3001: Gentle ping @craciunoiuc @nderjung PTAL when you have time. This is small (one condition in String() plus a test) and rebased on current sta…
+- 💬 you commented on unikraft/kraftkit#3001: Rebased onto the latest staging (conflict was with #2994's new test in config_test.go; kept both). Gentle ping @craciunoiuc @nderjung, PTAL …
+- 💬 you commented on unikraft/kraftkit#3011: @craciunoiuc what you think about the above as we can relieve 7.2 gb  what about /tmp/<digits> and kraft-run-*  
+- 💬 you commented on unikraft/kraftkit#3011: I found kraft leaves temp files behind (12 GB after ~110 runs). I have a fix for the stereoscope part (the biggest: every rootfs tar is copi…
+- 💬 you commented on unikraft/kraftkit#3011: partially done .  
+- 💬 you commented on unikraft/kraftkit#3012: @craciunoiuc done with 2 commits and trimmed down the comments  
+- 💬 you left a review comment on unikraft/kraftkit#3012: on it .  
+- 📝 PR merged unikraft/kraftkit#3001: null
+- 📝 PR merged unikraft/kraftkit#3012: null
+- 📝 PR opened unikraft/kraftkit#3012: null
+- 📝 issue labeled unikraft/kraftkit#3011: kraft leaks temporary files in /tmp: stereoscope copies of every rootfs, cpio archives, kraft-run dirs
+- 📝 issue opened unikraft/kraftkit#3011: kraft leaks temporary files in /tmp: stereoscope copies of every rootfs, cpio archives, kraft-run dirs
+- 🔍 you reviewed unikraft/kraftkit#3012
+
