@@ -340,3 +340,17 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 issue opened unikraft/kraftkit#3011: kraft leaks temporary files in /tmp: stereoscope copies of every rootfs, cpio archives, kraft-run dirs
 - 🔍 you reviewed unikraft/kraftkit#3012
 
+### 2026-12-24
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @MikeSpreitzer commented on kubestellar/kubestellar#3543: This is done.
+- 💬 @MikeSpreitzer commented on kubestellar/kubestellar#3546: This has been accomplished for a while.
+- 💬 @SaharshBhatnagar commented on openeverest/openeverest#3696: /assign
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3655: Unassigning @aditya9515 after 21 days without activity, so this is available again. @aditya9515 this isn't a judgement — life happens. If yo…
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3696: Assigned to @SaharshBhatnagar. Thanks for picking this up! A few things worth knowing: - Open your pull request with `Fixes #3696` in the de…
+- 💬 @github-actions[bot] commented on openeverest/openeverest#3696: Unassigning @aditya9515 after 21 days without activity, so this is available again. @aditya9515 this isn't a judgement — life happens. If yo…
+- 📝 PR opened unikraft/kraftkit#3018: null
+- 📝 issue labeled unikraft/kraftkit#3017: Kraftfile kconfig changes are ignored once a `.config.<target>` file exists
+- 📝 issue opened unikraft/kraftkit#3017: Kraftfile kconfig changes are ignored once a `.config.<target>` file exists
+
