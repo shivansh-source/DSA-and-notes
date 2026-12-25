@@ -354,3 +354,11 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 issue labeled unikraft/kraftkit#3017: Kraftfile kconfig changes are ignored once a `.config.<target>` file exists
 - 📝 issue opened unikraft/kraftkit#3017: Kraftfile kconfig changes are ignored once a `.config.<target>` file exists
 
+### 2026-12-25
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @spron-in commented on openeverest/helm-charts#100: Already fixed.
+- 💬 @spron-in commented on openeverest/helm-charts#90: Already fixed.
+- 📝 PR merged openeverest/helm-charts#99: null
+
