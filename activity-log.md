@@ -369,3 +369,23 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 💬 @ARYAN10227 commented on openeverest/openeverest#2844: /assign
 - 💬 @github-actions[bot] commented on openeverest/openeverest#2844: Assigned to @ARYAN10227. Thanks for picking this up! A few things worth knowing: - Open your pull request with `Fixes #2844` in the descript…
 
+### 2026-12-27
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 🍴 you forked unikraft/app-elfloader
+- 💬 you commented on unikraft/app-elfloader#111: @razvand PTAL
+- 💬 you commented on unikraft/catalog#145: I opened a draft PR that applies the configuration from your comment to library/java/17 using the current option names (as in java/25): <htt…
+- 💬 you commented on unikraft/catalog#174: The remaining failure was nats; fixed by #367 (merged)
+- 💬 you commented on unikraft/catalog#375:  the only failure is library/mongo:6.0 test (qemu, x86_64), which fails on main as well (scheduled runs since 21 Dec). It is a Unikraft comp…
+- 💬 you commented on unikraft/kraftkit#3018: Gentle ping @craciunoiuc @nderjung, PTAL when you have time. 
+- 💬 you commented on unikraft/unikraft#2123: EDESTADDRREQ comes from nl_sendto() in lib/posix-netlink, which requires connect() before a send without a destination. Linux sends such mes…
+- 📝 PR merged unikraft/catalog#367: null
+- 📝 PR opened unikraft/app-elfloader#111: null
+- 📝 PR opened unikraft/catalog#375: null
+- 📝 PR opened unikraft/catalog#376: null
+- 📝 PR opened unikraft/unikraft#2124: null
+- 📝 issue labeled unikraft/unikraft#2123: posix-netlink / ioctl: `ip addr` and `ifconfig` fail (write on a netlink socket gives EDESTADDRREQ, SIOCGIFCONF gives ENOSYS)
+- 📝 issue opened unikraft/app-elfloader#110: elf_load: mmap failures return -1, so an ELF that does not fit in memory fails without mentioning memory
+- 📝 issue opened unikraft/unikraft#2123: posix-netlink / ioctl: `ip addr` and `ifconfig` fail (write on a netlink socket gives EDESTADDRREQ, SIOCGIFCONF gives ENOSYS)
+
