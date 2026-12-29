@@ -389,3 +389,9 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 - 📝 issue opened unikraft/app-elfloader#110: elf_load: mmap failures return -1, so an ELF that does not fit in memory fails without mentioning memory
 - 📝 issue opened unikraft/unikraft#2123: posix-netlink / ioctl: `ip addr` and `ifconfig` fail (write on a netlink socket gives EDESTADDRREQ, SIOCGIFCONF gives ENOSYS)
 
+### 2026-12-28
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @recharte commented on openeverest/provider-sdk#89: Thanks for this! provider-sdk has moved into openeverest/openeverest as `provider-sdk/v2` (openeverest/openeverest#4150), so this repo doesn…
+
