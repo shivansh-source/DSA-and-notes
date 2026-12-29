@@ -395,3 +395,27 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 #### Elsewhere on GitHub
 - 💬 @recharte commented on openeverest/provider-sdk#89: Thanks for this! provider-sdk has moved into openeverest/openeverest as `provider-sdk/v2` (openeverest/openeverest#4150), so this repo doesn…
 
+### 2026-12-29
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- Create on shivansh-source/catalog
+- Create on shivansh-source/openeverest
+- 💬 @shreyashsri79 commented on openeverest/openeverest#4329: I ran the generator on the Instance CRD plus a BackupClass that uses more schema features, and compared the output with the schema. Descript…
+- 💬 you commented on openeverest/openeverest#4329: /cc @recharte PTAL  
+- 💬 you commented on openeverest/provider-sdk#88: Moved to openeverest/openeverest#4327, since provider-sdk now lives in that repository. The change is in openeverest/openeverest#4329.
+- 💬 you commented on openeverest/provider-sdk#89: @recharte yess I will open it there only thank you .
+- 💬 you commented on openeverest/provider-sdk#89: provider-sdk has moved into openeverest/openeverest, so this continues there as openeverest/openeverest#4329, which fixes openeverest/openev…
+- 💬 you commented on unikraft/app-elfloader#111: @razvand Thanks for testing this on so many setups. Both points are fixed: - the NOBITS path now computes the length before mmap() and passe…
+- 💬 you commented on unikraft/app-elfloader#111: Thanks for the review! @razvand 
+- 💬 you commented on unikraft/catalog#376: @razvand Thanks for the thorough testing. Done: README back to 1024M, JVM flags dropped, netdev options added, commit message updated with F…
+- 💬 you commented on unikraft/unikraft#2011: Another data point for this fix: the `library/mongo:6.0` scheduled CI job in unikraft/catalog (`test (qemu, x86_64)`) fails on `main` with t…
+- 📝 PR closed openeverest/provider-sdk#89: null
+- 📝 PR merged unikraft/catalog#376: null
+- 📝 PR opened openeverest/openeverest#4329: null
+- 📝 PR opened unikraft/catalog#377: null
+- 📝 issue closed openeverest/provider-sdk#88: Generate a Markdown reference of every field an Instance exposes
+- 📝 issue labeled openeverest/openeverest#4327: feat(provider-sdk): generate a parameter reference with --reference-doc
+- 📝 issue opened openeverest/openeverest#4327: feat(provider-sdk): generate a parameter reference with --reference-doc
+- 🔨 pushed 0 commit(s) to shivansh-source/openeverest
+
