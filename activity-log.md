@@ -430,3 +430,10 @@ Auto-generated daily digest of repo activity (days are IST, UTC+0530).
 ### 2026-12-31
 - no new activity in this repo; last change was `0b6815b Update activity-log.md`
 
+### 2027-01-01
+- no new activity in this repo; last change was `0b6815b Update activity-log.md`
+
+#### Elsewhere on GitHub
+- 💬 @github-actions[bot] commented on kgateway-dev/kgateway#10525: This issue has been marked as stale because of no activity in the last 90 days. It will be closed in the next 30 days unless it is tagged "n…
+- 💬 @imnamannsr commented on asyncapi/cli#1743: Hi @Shurtu-gal , since it has been over a year with no linked PR or update from @DarshanCode2005 , is this issue still open for someone to p…
+
